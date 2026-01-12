@@ -1,0 +1,6 @@
+path: ./dataset
+train: images/train
+val: images/val
+
+nc: 7
+names: ['0', '1', '2', '3', '4', '5', '6']
